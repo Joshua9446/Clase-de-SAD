@@ -11,6 +11,12 @@
 <img width="688" height="162" alt="Captura de pantalla 2026-11-26 090749" src="https://github.com/user-attachments/assets/e2bb77d0-2493-4a59-b43a-08848b3945ef" />
 <img width="1179" height="689" alt="image" src="https://github.com/user-attachments/assets/b068fd8b-550d-478c-93bd-4de1131bb352" />
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/553dd693-8700-499d-9e4f-ea154a63c1b4" />
+<h1>Conexión SSH:</h1>
+<img width="626" height="59" alt="image" src="https://github.com/user-attachments/assets/979d00a1-8227-471a-871c-d579312f80fd" />
+<img width="763" height="421" alt="image" src="https://github.com/user-attachments/assets/f69840f1-7c4f-470e-a4d7-97ccf08f8b53" />
+
+<H1>Bloquear SSH:</H1>
+<img width="1919" height="612" alt="image" src="https://github.com/user-attachments/assets/a5274de8-bef2-4abd-af8f-b01bf3bb340a" />
 
 
 
