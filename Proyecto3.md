@@ -10,7 +10,8 @@
 <img width="651" height="133" alt="Captura de pantalla 2026-11-26 090541" src="https://github.com/user-attachments/assets/9637c62f-9427-4c50-b3db-4cd8fa13d32e" />
 <img width="688" height="162" alt="Captura de pantalla 2026-11-26 090749" src="https://github.com/user-attachments/assets/e2bb77d0-2493-4a59-b43a-08848b3945ef" />
 <img width="1179" height="689" alt="image" src="https://github.com/user-attachments/assets/b068fd8b-550d-478c-93bd-4de1131bb352" />
-<img width="939" height="584" alt="image" src="https://github.com/user-attachments/assets/19d016a5-7f07-4d0d-ab54-55fc2d07268d" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/553dd693-8700-499d-9e4f-ea154a63c1b4" />
+
 
 
 
